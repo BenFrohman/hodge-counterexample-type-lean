@@ -1,12 +1,12 @@
-# HodgeDisproof
+# Hodge Counterexample Type (Lean 4)
 
-[![certify.yml](https://github.com/BenFrohman/HodgeDisproof/actions/workflows/certify.yml/badge.svg?branch=main)](https://github.com/BenFrohman/HodgeDisproof/actions/workflows/certify.yml)
+[![certify.yml](https://github.com/BenFrohman/hodge-counterexample-type-lean/actions/workflows/certify.yml/badge.svg?branch=main)](https://github.com/BenFrohman/hodge-counterexample-type-lean/actions/workflows/certify.yml)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23627612.svg)](https://doi.org/10.5281/zenodo.23627612)
 
 ## Current official CI kernel certificate
 
-[certificates/kernel-certificate-run47091999131-29159ca0/](certificates/kernel-certificate-run47091999131-29159ca0/) holds the unmodified CI artifact from [run 47091999131](https://github.com/BenFrohman/HodgeDisproof/actions/runs/47091999131) on commit `29159ca0` (main), whose Lean sources match this branch. Quoted from its files:
+[certificates/kernel-certificate-run47091999131-29159ca0/](certificates/kernel-certificate-run47091999131-29159ca0/) holds the unmodified CI artifact from [run 47091999131](https://github.com/BenFrohman/hodge-counterexample-type-lean/actions/runs/47091999131) on commit `29159ca0` (main), whose Lean sources match this branch. Quoted from its files:
 - `lean-toolchain: leanprover/lean4:v4.22.0`
 - `Build completed successfully.`
 - `RESULT: 0 hits`
@@ -17,7 +17,7 @@ The earlier certificate files in `certificates/` (run 43953903981) are kept unch
 
 ## Kernel certificate
 
-[certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `34af749`, `leanprover/lean4:v4.22.0`. `lake build` passes; the sorry/axiom scan finds 0 hits; **6 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 3 of 3 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/HodgeDisproof/actions/runs/43938060415)).
+[certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `34af749`, `leanprover/lean4:v4.22.0`. `lake build` passes; the sorry/axiom scan finds 0 hits; **6 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 3 of 3 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/hodge-counterexample-type-lean/actions/runs/43938060415)).
 
 **Author:** Benjamin Stanley Frohman (ORCID: [0009-0006-7068-3718](https://orcid.org/0009-0006-7068-3718))  
 **Zenodo DOI:** [`10.5281/zenodo.23627612`](https://doi.org/10.5281/zenodo.23627612)  
